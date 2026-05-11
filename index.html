@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestionnaire de tâche</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1 class="title">GESTIONNAIRE DE TACHE</h1>
+    <div class="btn">
+        <button class="add">Ajouter</button>
+        <button class="delete">Supprimer</button>
+    </div>
+    <form class="addModdle">
+        <div class="modal_content">
+            <div class="input_group">
+                <label for="titre" class="titrel">Titre</label>
+                <input type="text" id="titre" placeholder="Donner un titre à votre tâche" required>
+            </div>
+            <div class="input_group">
+                <label for="Description" class="titrel">Description</label>
+                <textarea id="description" placeholder="Que contient votre liste de tâche ?" required></textarea>
+            </div>
+            <div class="input_group">
+                <label for="Date" class="titrel">Date</label>
+                <input type="date" id="Date" required>
+            </div>
+            <button class="save" type="submit">Enregistrer</button>
+        </div>
+    </form>
+    <div class="tache_cat">
+        <div class="categorie_attente" data-status="En attente">
+            <h3>TACHE : EN ATTENTE</h3>
+        </div>
+        <div class="categorie_encours" data-status="En cours">
+            <h3>TACHE : EN COURS</h3>
+        </div>
+        <div class="categorie_termine" data-status="Terminé">
+            <h3>TACHE : TERMINER</h3>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
